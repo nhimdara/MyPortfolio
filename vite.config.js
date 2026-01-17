@@ -7,4 +7,5 @@ export default defineConfig({
   plugins: [react(),
     tailwindcss(),
   ],
+  base: process.env.NHIM_DARA || "/MyPortfolio",
 })
